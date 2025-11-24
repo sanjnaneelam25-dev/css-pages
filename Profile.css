@@ -1,0 +1,24 @@
+body{
+    background-image: url(img4\ .webp);
+    padding: 14px ;
+    margin: 100px;
+
+}
+h1{
+    text-align: center;
+}
+ img{
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+}
+p{
+    text-align: center;
+    
+}
+ul{
+    text-align: center;
+}

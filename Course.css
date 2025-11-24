@@ -1,0 +1,23 @@
+body{
+    background-image:url(img6s.jpeg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center ;
+    background-attachment: fixed;
+}
+nav{
+    text-align: center;
+
+}
+h1{
+    text-align: center;
+}
+img{
+    display: block;
+    margin: auto;
+}
+h2{
+    text-align: center;
+}
+
+

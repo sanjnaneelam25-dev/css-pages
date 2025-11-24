@@ -1,0 +1,23 @@
+body{
+    background-image:url(img5.avif) ;
+    background-repeat: no-repeat;
+    background-size:cover ;
+    background-position: center;
+    /* background-attachment: fixed; */
+
+}
+header{
+    text-align: center;
+}
+nav{
+    text-align: center;
+}
+img{
+    display: block;
+    margin: auto;
+    
+}
+h2{
+    text-align: center;
+}
+
